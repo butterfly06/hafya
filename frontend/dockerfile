@@ -9,4 +9,4 @@ RUN npm install
 
 COPY . .
 
-CMD ["ng", "serve", "--host", "0.0.0.0", "--proxy-config", "proxy.conf.json"]
+CMD ["ng", "serve", "--host", "0.0.0.0", "--allowed-hosts", "mvogus.com", "--proxy-config", "proxy.conf.js"]
